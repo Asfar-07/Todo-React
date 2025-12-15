@@ -2,7 +2,7 @@
 ## 📖 Description
 A simple and responsive Todo application built using React to manage daily tasks efficiently.
 
-This repository helps beginners learn by contributing real projects and GitHub profiles while improving skills through ands-on practice and code reviews.
+This repository helps beginners learn by contributing real projects and GitHub profiles while improving skills through code reviews and hands-on practice.
 ## Features
 - Add and delete tasks
 - Mark tasks as completed
